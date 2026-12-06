@@ -1,8 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP Carpintería | Diseño y calidad</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #080808;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 2px solid #c9a33b;
+}
+
+header h1 {
+  color: #d4af37;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+header p {
+  color: #ccc;
+  margin-top: 8px;
+}
+
+nav {
+  text-align: center;
+  padding: 15px;
+  background: #171717;
+}
+
+nav a {
+  color: #d4af37;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 14px;
+}
+
+.portada {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(#000b, #000b),
+  url("https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1400");
+  background-size: cover;
+  background-position: center;
+}
+
+.portada h2 {
+  font-size: 38px;
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.portada p {
+  font-size: 17px;
+  color: #eee;
+}
+
+.boton {
+  display: inline-block;
+  background: #d4af37;
+  color: black;
+  padding: 13px 25px;
+  margin-top: 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+section {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+h2.titulo {
+  color: #d4af37;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.descripcion {
+  max-width: 750px;
+  margin: auto;
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tarjeta {
+  background: #1c1c1c;
+  padding: 30px 20px;
+  border: 1px solid #806b30;
+  border-radius: 10px;
+}
+
+.tarjeta h3 {
+  color: #d4af37;
+  margin-bottom: 12px;
+}
+
+.tarjeta p {
+  color: #ccc;
+  line-height: 1.5;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.foto {
+  background: #202020;
+  border: 1px dashed #d4af37;
+  border-radius: 8px;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d4af37;
+  padding: 15px;
+}
+
+.musica {
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #1c1c1c;
+  border: 1px solid #806b30;
+  border-radius: 10px;
+}
+
+.musica h3 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.musica iframe {
+  width: 100%;
+  height: 220px;
+  border: 0;
+  border-radius: 8px;
+}
+
+.contacto {
+  background: #171717;
+}
+
+footer {
+  background: #080808;
+  border-top: 2px solid #d4af37;
+  text-align: center;
+  padding: 25px;
+  color: #ccc;
+}
+
+footer strong {
+  color: #d4af37;
+}
+
+@media(max-width: 600px) {
+  .portada h2 {
+    font-size: 29px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>AP CARPINTERÍA</h1>
+  <p>Diseño, dedicación y calidad en cada detalle</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#galeria">Trabajos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="portada" id="inicio">
+  <h2>CREAMOS TUS IDEAS</h2>
+  <p>Carpintería con estilo, calidad y profesionalismo.</p>
+  <a href="#servicios" class="boton">CONOCE NUESTROS SERVICIOS</a>
+</div>
+
+<section id="nosotros">
+  <h2 class="titulo">SOBRE NOSOTROS</h2>
+  <p class="descripcion">
+    En AP Carpintería trabajamos para convertir tus ideas
+    en proyectos únicos. Nos enfocamos en los detalles,
+    la calidad de los materiales y buenos acabados.
+  </p>
+</section>
+
+<section id="servicios">
+  <h2 class="titulo">NUESTROS SERVICIOS</h2>
+
+  <div class="servicios">
+    <div class="tarjeta">
+      <h3>Cocinas</h3>
+      <p>Diseño y fabricación de cocinas a medida.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Closets</h3>
+      <p>Closets personalizados para aprovechar tus espacios.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Muebles</h3>
+      <p>Muebles diseñados según tus necesidades.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Puertas</h3>
+      <p>Fabricación e instalación de puertas de madera.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2 class="titulo">NUESTROS TRABAJOS</h2>
+
+  <p class="descripcion">
+    Aquí podrás conocer algunos de nuestros proyectos.
+    Próximamente agregaremos fotografías reales.
+  </p>
+
+  <div class="galeria">
+    <div class="foto">FOTO DE PROYECTO 1</div>
+    <div class="foto">FOTO DE PROYECTO 2</div>
+    <div class="foto">FOTO DE PROYECTO 3</div>
+    <div class="foto">FOTO DE PROYECTO 4</div>
+  </div>
+</section>
+
+<section id="musica">
+  <h2 class="titulo">🎵 MÚSICA FAVORITA</h2>
+  <p class="descripcion">
+    Disfruta de nuestra selección musical mientras conoces
+    nuestros trabajos.
+  </p>
+
+  <div class="musica">
+    <h3>¿Comprendes, Mendes? Sinfónico</h3>
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/unGqFykyDaw"
+      title="Comprendes Mendes Sinfónico"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="musica">
+    <h3>Del Negociante</h3>
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/sAw8aiU5Ris"
+      title="Del Negociante - Los Plebes del Rancho"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <h2 class="titulo">CONTACTA CON NOSOTROS</h2>
+  <p class="descripcion">
+    ¿Tienes un proyecto en mente?
+    Nos encantará ayudarte a hacerlo realidad.
+  </p>
+  <p style="color:#d4af37; margin-top:20px;">
+    Próximamente agregaremos nuestro número de contacto.
+  </p>
+</section>
+
 <footer>
-<strong>AP CARPINTERÍA</strong>
-<p>Diseño, dedicación y calidad en cada
-detalle.</p>
-<p>© 2026 AP Carpintería</p>
+  <strong>AP CARPINTERÍA</strong>
+  <p>Diseño, dedicación y calidad en cada detalle.</p>
+  <p>© 2026 AP Carpintería</p>
 </footer>
 
 </body>
